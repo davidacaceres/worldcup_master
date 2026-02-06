@@ -1,0 +1,5 @@
+{
+  "name": "Mundial Master - Pronósticos de Fútbol",
+  "description": "Una aplicación interactiva para realizar predicciones de los partidos de la Copa Mundial, ganar puntos por aciertos en el marcador y competir en un ranking global con la ayuda de análisis por IA.",
+  "requestFramePermissions": []
+}

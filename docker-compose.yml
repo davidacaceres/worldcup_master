@@ -1,0 +1,19 @@
+
+version: '3.8'
+
+services:
+  mundial-master:
+    build: .
+    container_name: mundial-master-app
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - PORT=3000
+      - JWT_SECRET=change_me_in_production_please
+      - ALLOWED_EMAIL_DOMAINS=mundialmaster.com,gmail.com
+      # Si usas base de datos real en el futuro:
+      # - DATABASE_URL=postgresql://...
+    volumes:
+      # Persistencia de SQLite si se usa
+      - ./prisma:/app/prisma
